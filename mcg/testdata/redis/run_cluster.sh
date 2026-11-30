@@ -20,6 +20,7 @@ for i in 0 1 2; do
  cat << EOF > node_$p/redis.conf
  port $p
  cluster-enabled yes
+ cluster-bus-port-protected-mode no
  cluster-config-file cluster.conf
  cluster-node-timeout 5000
  notify-keyspace-events "KEA"
