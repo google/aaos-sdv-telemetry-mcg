@@ -149,10 +149,10 @@ go_sdk.download(version = "1.26.8")
 oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 oci.pull(
     name = "distroless_base",
-    # digest version 2026-05-27 of latest
+    # digest version 2026-11-30 of latest
     # TODO(b/316988911): Update the digest hash every 6 months.
     # Visit the gcr.io link, find the image tagged latest, and click copy hash, then strip it at the @ sign.
-    digest = "sha256:58695f439f772a00009c8f6be4c183f824c1f556d74b313c30900f167e4772f8",
+    digest = "sha256:fabbf1c0c357a3d42550111351daed089b20a2c954df13ee2fcff60602515e84",
     image = "gcr.io/distroless/base-debian12",
     platforms = [
         "linux/amd64",
